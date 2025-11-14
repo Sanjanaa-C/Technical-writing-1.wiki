@@ -10,3 +10,5 @@ Here is the text.
 ### Heading 3
 
 Welcome to the Technical-writing-1 wiki!
+
+[Email me](mailto:someone@example.com)
