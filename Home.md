@@ -18,3 +18,10 @@ Here is the text.
 Welcome to the Technical-writing-1 wiki!
 
 [Email me](mailto:someone@example.com)
+
+<div align="left">
+     <a href="https://www.youtube.com/results?search_query=motivational+speech">
+       <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+    </a>
+</div>
+
